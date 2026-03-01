@@ -1,0 +1,19 @@
+{
+  "model_name": "XGBoost",
+  "cv_accuracy": 0.8360931517167784,
+  "numeric_features": [
+    "Age",
+    "Fare",
+    "FamilySize",
+    "SibSp",
+    "Parch"
+  ],
+  "categorical_features": [
+    "Pclass",
+    "Sex",
+    "Embarked",
+    "Title",
+    "IsAlone",
+    "CabinDeck"
+  ]
+}
